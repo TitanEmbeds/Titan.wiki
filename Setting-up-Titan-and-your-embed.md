@@ -29,4 +29,4 @@ An Iframe Embed is the one you would like to use for embedding the chat onto you
 
 # ...but that's not it 
 
-Our embed allows for some insane customisation like themes or, for the more experienced, adding your own CSS code. You will not need to replace your Iframe Embed or Direct Link after you make changes to your embed, as the changes are handled entirely from the server-side.
+Our embed allows for some insane customisation like themes or, for the more experienced, adding your own CSS code. You can read more about CSS slots on its wiki page.
