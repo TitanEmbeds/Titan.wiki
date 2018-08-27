@@ -14,4 +14,4 @@ You have to replace "<ThemeName>" with the name of the theme you would like to u
 
 # Demo
 
-You may demo this [here](https://titanembeds.com/embed/295085744249110529?theme=FireWyvern). The Fire Wyvern theme is used in this instance, but you may replace the ``theme`` query parameter with another one to see what you like.
+You may demo this [here](https://titanembeds.com/embed/295085744249110529?theme=FireWyvern). The Fire Wyvern theme is used in this instance, but you may replace the ``theme`` query parameter's value with another one to see what you like.
