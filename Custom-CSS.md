@@ -16,3 +16,7 @@ After you have obtained a CSS slot, it will show up on your dashboard.
 Each CSS slot has a unique CSS ID assigned to it. It can be found in the CSS editor for the particular slot you would like to use.
 
 You need to use the CSS query parameter with your CSS ID appended to your embed's URL to assign it. If you don't, your embed will load without you custom CSS. Links with and without the CSS query parameter with different CSS IDs may be used interchangeably if so desired.
+
+# That's great and all, but how does CSS even work?
+
+CSS has so many options that all of its capabilities could never be properly explained in just one wiki page. Great free sources where these are fully explained include [W3Schools](https://www.w3schools.com/css/default.asp), [FreeCodeCamp](https://learn.freecodecamp.org/responsive-web-design/basic-css) and others.
