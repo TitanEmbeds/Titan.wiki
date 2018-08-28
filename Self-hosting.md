@@ -9,3 +9,7 @@ Once you cloned the project, install the Python dependencies with ``pip install 
 # $ echo "Ansible Playbooks"
 
 If you happen to have a copy of Ubuntu on your server, you may head onto our [Ansible Playbooks repository](https://github.com/TitanEmbeds/ansible-playbooks) and perform a near-to-automatic installation of Titan.
+
+# console.log("Need some help?");
+
+There's a lot that can go wrong while trying to set-up Titan on your server. Feel free to visit our [Discord server](https://discord.io/Titan) to ask any questions!
