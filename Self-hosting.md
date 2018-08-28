@@ -6,6 +6,6 @@ Would you like to run your own copy of Titan Embeds? There are two parts that in
 
 Once you cloned the project, install the Python dependencies with ``pip install -r requirements.txt``. Ensure that you are utilizing Python 3.5's pip.
 
-# echo "Ansible Playbooks"
+# $ echo "Ansible Playbooks"
 
 If you happen to have a copy of Ubuntu on your server, you may head onto our [Ansible Playbooks repository](https://github.com/TitanEmbeds/ansible-playbooks) and perform a near-to-automatic installation of Titan.
