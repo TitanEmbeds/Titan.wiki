@@ -1,4 +1,4 @@
-# 你喜欢用你不懂的语言阅读文字吗?
+# 你喜欢用你不懂的语言阅读文字吗？
 Yeah, me neither. Luckily, thanks to all of our awesome translators over on [Crowdin](http://translate.titanembeds.com/project/titanembeds), Titan Embeds is available in multiple languages! By default, your embed will automatically select a language based on the user's browser settings. This feature should perfectly integrate with any multilingual sites. The following languages are available as of August 2018:
 
 * Catalan (Català) [ca_ES]
