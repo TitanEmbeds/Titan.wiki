@@ -28,10 +28,10 @@ Yeah, me neither. Luckily, thanks to all of our awesome translators over on [Cro
 
 The translates for each language are credited on [Titan Embeds' about page](https://titanembeds.com/about). Translators that are member of our Discord user can be recognised by their translator role.
 
-# I don't want my embed to automatically select a language
-
-You can force the embed to use a specific language by appending a query paramater at the end of your embed's URL. In this case, you should use: ``lang=<language>``. For example, if you'd like to force the embed to, say, use the Dutch language, the query parameter should look like this: ``lang=nl_NL``. If you did everything correctly, your link should look similar to this one: ``https://titanembeds.com/embed/295085744249110529?lang=nl_NL``.
-
 # I want to help!
 
 Sounds great! Head over to Crowdin and [create an account](http://translate.titanembeds.com/join). After you've done so, verify your e-mail address and translate away!
+
+# I don't want my embed to automatically select a language
+
+You can force the embed to use a specific language by appending a query paramater at the end of your embed's URL. In this case, you should use: ``lang=<language>``. For example, if you'd like to force the embed to, say, use the Dutch language, the query parameter should look like this: ``lang=nl_NL``. If you did everything correctly, your link should look similar to this one: ``https://titanembeds.com/embed/295085744249110529?lang=nl_NL``.
