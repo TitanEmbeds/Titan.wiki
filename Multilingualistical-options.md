@@ -26,7 +26,7 @@ Yeah, me neither. Luckily, thanks to all of our awesome translators over on [Cro
 * Chinese Simplified (简体中文) [zh_Hans_CN]
 * Chinese Traditional (中国传统的) [zh_Hant_TW]
 
-The translates for each language are credited on [Titan Embeds' about page](https://titanembeds.com/about). Translators that are member of our Discord user can be recognised by their translator role.
+The translators for each language are credited on [Titan Embeds' about page](https://titanembeds.com/about). Translators that are member of our Discord user can be recognised by their translator role.
 
 # I want to help!
 
