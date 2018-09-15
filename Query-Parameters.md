@@ -32,7 +32,7 @@ The ``theme`` parameter we are using for this example uses strings for its value
 
 ``https://titanembeds.com/embed/295085744249110529?theme=IceWyvern``
 
-## Let's see what we've cooked up
+## 4. Let's see what we've cooked up
 
 You have successfully applied a query parameter! In case you're curious, here are the results.
 
