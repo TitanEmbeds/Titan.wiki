@@ -8,16 +8,16 @@ You can use the following commands with the Titan bot on your server. Every comm
 
 Command | Description
 --- | ---
-invite | Replies with an OAuth URL used to invite the bot to your server
-members | Replies with a list of members logged into your Titan Embed.
-server | Replies with an instant invite to the Titan Embeds support server.
+``invite`` | Replies with an OAuth URL used to invite the bot to your server
+``members`` | Replies with a list of members logged into your Titan Embed.
+``server`` | Replies with an instant invite to the Titan Embeds support server.
 
 Titan can also ban or kick guest users. In each of the following commands, the username does not need to be a full string and the discriminator is optional.
 
 Command | Description
 --- | ---
-ban <username> | Bans the user by the username.
-kick <username> | Kicks the user by the username.
+``ban <username>`` | Bans the user by the username.
+``kick <username>`` | Kicks the user by the username.
 
 # @Titan, is that all you can do?
 
