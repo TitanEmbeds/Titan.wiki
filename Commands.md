@@ -12,7 +12,7 @@ Command | Description
 ``members`` | Replies with a list of members logged into your Titan Embed.
 ``server`` | Replies with an instant invite to the Titan Embeds support server.
 
-Titan can also ban or kick guest users. In each of the following commands, the username does not need to be a full string and the discriminator is optional.
+Titan can also ban or kick guest users. For each of the following commands, the username does not need to be a full string and the discriminator is optional.
 
 Command | Description
 --- | ---
