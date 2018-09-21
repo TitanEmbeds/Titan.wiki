@@ -46,6 +46,10 @@ html body {
     color: white;
 }
 
+div.markdown-body h1 {
+    color: white;
+}
+
 #wiki-body {
     color: white;
 }
