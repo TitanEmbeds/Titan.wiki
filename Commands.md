@@ -11,6 +11,7 @@ Command | Description
 ``invite`` | Replies with an OAuth URL used to invite the bot to your server
 ``members`` | Replies with a list of members logged into your Titan Embed.
 ``server`` | Replies with an instant invite to the Titan Embeds support server.
+``help`` | Replies with a list of helpful links to get going.
 
 Titan can also ban or kick guest users. For each of the following commands, the username does not need to be a full string and the discriminator is optional.
 
