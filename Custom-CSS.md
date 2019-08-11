@@ -1,6 +1,6 @@
 # Straight to the dark side, huh?
 
-Titan Embeds has support for custom CSS. This enables you make the embed look how you want it to be. You can use it to make the embed fit with your site's theme, for example. If you don't know what CSS is, this might not be for you. In that case, we recommend you to take a look at our pre-built themes instead.
+Titan Embeds has support for custom CSS. This enables you make the embed look how you want it to be. You can use it to make the embed fit with your site's theme, for example. If you don't know about CSS, this might not be for you. In that case, we recommend you to take a look at our pre-built themes instead.
 
 # Obtaining CSS slots 
 
